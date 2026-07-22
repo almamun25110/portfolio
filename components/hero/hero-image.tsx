@@ -1,15 +1,26 @@
+"use client";
+
+import { motion } from "framer-motion";
 import Image from "next/image";
 
 export default function HeroImage() {
   return (
-    <div className="flex justify-center">
+    <motion.div
+      animate={{
+        y: [0, -12, 0],
+      }}
+      transition={{
+        duration: 5,
+        repeat: Infinity,
+      }}
+      className="flex justify-center"
+    >
       <Image
         src="/developer.svg"
-        alt="Developer Illustration"
         width={520}
         height={520}
-        priority
+        alt="Developer"
       />
-    </div>
+    </motion.div>
   );
 }

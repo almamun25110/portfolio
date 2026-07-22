@@ -1,11 +1,11 @@
-'use client'
+"use client";
 
+import { motion } from "framer-motion";
+import { fadeUp } from "@/lib/motion";
 import AvailabilityBadge from "./availability-badge";
 import HeroButtons from "./hero-buttons";
 import HeroSocial from "./hero-social";
-import { motion } from "framer-motion";
-
-import { fadeUp } from "@/lib/motion";
+import HeroStats from "./hero-stats";
 
 export default function HeroContent() {
   return (
@@ -21,9 +21,7 @@ export default function HeroContent() {
       </p>
 
       <h1 className="mt-2 text-5xl font-extrabold tracking-tight lg:text-7xl">
-        <span className="bg-linear-to-r from-blue-500 via-cyan-500 to-violet-500 bg-clip-text text-transparent">
-          Al Mamun
-        </span>
+        Al Mamun
       </h1>
 
       <h2 className="mt-5 text-2xl font-semibold text-primary">
@@ -39,6 +37,7 @@ export default function HeroContent() {
       <HeroButtons />
 
       <HeroSocial />
+      <HeroStats />
     </motion.div>
   );
 }

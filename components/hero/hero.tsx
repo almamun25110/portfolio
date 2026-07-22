@@ -7,10 +7,12 @@ export default function Hero() {
     <section className="
       relative
       overflow-hidden
-      py-32"
-    >
+      py-24 lg:py-36
+    ">
+      <div className="absolute left-20 top-20 h-72 w-72 rounded-full bg-blue-500/20 blur-[120px]"></div>
+      <div className="absolute bottom-10 right-20 h-72 w-72 rounded-full bg-violet-500/20 blur-[120px]"></div>
       <Container>
-        <div className="absolute left-20 top-20 h-72 w-72 rounded-full bg-blue-500/20 blur-[120px]" >
+        <div className="grid items-center gap-14 lg:grid-cols-2">
           <HeroContent />
           <HeroImage />
         </div>
