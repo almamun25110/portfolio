@@ -14,7 +14,6 @@ export const projects: Project[] = [
     technologies: [
       "Next.js",
       "TypeScript",
-      "Tailwind CSS",
       "MongoDB",
       "OpenAI",
     ],
@@ -161,6 +160,72 @@ export const projects: Project[] = [
       "How to design ecommerce data structures.",
       "How to integrate payment functionality.",
       "How to create scalable full-stack features.",
+    ],
+  },
+
+   {
+    id: 3,
+    slug: "portfolio-website",
+    title: "Portfolio Website",
+    shortDescription: "Personal portfolio to showcase projects and skills.",
+    description:
+      "A personal portfolio website built with Next.js and Tailwind CSS to showcase projects, skills and experience.",
+
+    image: "/projects/portfolio.jpg",
+
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+    ],
+
+    githubUrl: "https://github.com/yourusername/portfolio",
+
+    liveUrl: "https://yourname.com/portfolio",
+
+    featured: true,
+    category: "full-stack",
+
+    createdAt: "2026",
+     overview:
+      "A modern portfolio website designed to showcase projects, skills and experience.",
+
+    problem:
+      "Individuals need a professional online presence to display their work and attract opportunities.",
+    solution:
+      "The platform provides a clean, responsive interface to showcase projects and skills effectively.",
+
+    features: [
+      {
+        title: "Project Showcase",
+        description:
+          "Users can display their projects with detailed descriptions and images.",
+      },
+
+      {
+        title: "Skills Display",
+        description:
+          "Users can showcase their skills and expertise in a structured manner.",
+      },
+    ],
+
+    architecture:
+      "The application uses Next.js for the application layer, PostgreSQL for persistent data storage and Prisma as the database ORM.",
+
+    challenges: [
+      {
+        challenge:
+          "Managing project and skill data.",
+
+        solution:
+          "A structured database schema was designed to keep project and skill data organized.",
+      },
+    ],
+
+    lessonsLearned: [
+      "How to design portfolio data structures.",
+      "How to create a responsive UI.",
+      "How to build a scalable full-stack application.",
     ],
   },
 ];

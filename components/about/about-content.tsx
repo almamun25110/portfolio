@@ -46,7 +46,8 @@ export default function AboutContent() {
         ))}
       </div>
 
-      <Button asChild>
+      <Button asChild 
+      className="flex hover:text-blue-700">
         <Link
           href={aboutData.resumeUrl}
           target="_blank"

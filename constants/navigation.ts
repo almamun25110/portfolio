@@ -1,18 +1,18 @@
 export const NAV_LINKS = [
+   {
+    title: "About",
+    href: "#about",
+  },
+   {
+    title: "Skills",
+    href: "#skills",
+  },
   {
     title: "Projects",
-    href: "/projects",
-  },
-  {
-    title: "Blog",
-    href: "/blog",
-  },
-  {
-    title: "About",
-    href: "/about",
+    href: "#projects",
   },
   {
     title: "Contact",
-    href: "/contact",
+    href: "#contact",
   },
 ];
