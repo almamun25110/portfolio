@@ -6,11 +6,11 @@ export const certifications: Certification[] = [
 
     name: "Full-Stack Web Development",
 
-    issuer: "Certification Provider",
+    issuer: "Creative IT Institute",
 
     issueDate: "2024",
 
-    credentialUrl: "https://example.com",
+    credentialUrl: "https://www.creativeitinstitute.com/",
 
     description:
       "Certification covering modern frontend and backend web development technologies.",

@@ -69,7 +69,7 @@ export default function ContactInfo() {
         <div className="mt-4 flex gap-3">
           {contactInfo.socialLinks.map((social) => {
             const Icon =
-              social.name === "FaGitHub"
+              social.name === "GitHub"
                 ? FaGithub
                 : FaLinkedin;
 

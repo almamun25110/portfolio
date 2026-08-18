@@ -4,11 +4,11 @@ export const education: Education[] = [
   {
     id: "computer-science-degree",
 
-    institution: "Your University Name",
+    institution: "Moqbular Rahman Govt. College Panchagarh",
 
     degree: "Bachelor's Degree",
 
-    field: "Computer Science",
+    field: "Physics",
 
     startDate: "2020",
 
